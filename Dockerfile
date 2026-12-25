@@ -1,4 +1,4 @@
-FROM harbor.ntppool.org/perlorg/base-os:3.23.3
+FROM harbor.ntppool.org/perlorg/base-os:3.24.4
 
 LABEL org.opencontainers.image.source="https://github.com/perlorg/cnntp"
 LABEL org.opencontainers.image.description="Colobus NNTP / ezmlm Web Archive publisher"
